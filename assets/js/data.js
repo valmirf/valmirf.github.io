@@ -50,7 +50,7 @@ const SITE = {
     ],
     en: [
       'I am an Associate Professor in the Department of Computing at <a href="https://www.ufrpe.br" target="_blank" rel="noopener">UFRPE</a>, where I have taught since 2013, and one of the leaders of <a href="https://dc.ufrpe.br/node/14" target="_blank" rel="noopener">VCL — Visual Computing Lab</a>. I am also a member of <a href="https://aiboxlab.org" target="_blank" rel="noopener">AIBox Lab</a>, the artificial intelligence laboratory of the same department, and a research member of <a href="https://www.nees.ufal.br" target="_blank" rel="noopener">NEES</a>, at UFAL. I did my PhD at <a href="https://www2.cin.ufpe.br" target="_blank" rel="noopener">CIn/UFPE</a>, advised by Francisco de Assis Tenório de Carvalho, where I developed semi-supervised clustering algorithms with automatic variable weighting.',
-      "I work mainly on computer vision. <strong>Handwritten text recognition</strong> is my oldest line, and it is where the education projects begin: before an essay or a child's arithmetic can be assessed, what is written by hand has to be read. I have followed this line since 2007, when I started in document image analysis. My projects almost always start from the same combination. On one side, a problem that already exists outside the university: bather safety, elementary mathematics assessment, communication for people who do not speak. On the other, scarce resources, in both hardware and data. Among the answers are compact models, the fine-tuning that makes them competitive, and computational cost as an optimisation objective.",
+      "I work mainly on computer vision. <strong>Handwritten text recognition</strong> is my oldest line, and it is where the education projects begin: before an essay or a child's arithmetic can be assessed, what is written by hand has to be read. I have followed this line since 2007, when I started in document image analysis. My projects almost always start from the same combination. On one side, a problem that already exists outside the university: bather safety, elementary mathematics assessment, communication for people who do not speak. On the other, scarce resources, in both hardware and data. Among the answers are compact models, the fine-tuning that makes them competitive, and computational cost as an optimization objective.",
       "Most of these projects leave an annotated dataset behind: beach imagery, metaphase chromosomes, students' handwritten equations, school essays, augmentative and alternative communication pictograms. Building and annotating the set was part of the work in each one. For augmentative and alternative communication in Portuguese, no public dataset existed at all. Three are already open: <a href='https://doi.org/10.5281/zenodo.4041488' target='_blank' rel='noopener'>MyFood</a> and <a href='https://doi.org/10.5281/zenodo.15611389' target='_blank' rel='noopener'>Chromo-CRCN</a> on Zenodo, and the <a href='https://www.kaggle.com/datasets/aibox-lab/portuguese-narrative-essays' target='_blank' rel='noopener'>essay</a> corpus on Kaggle.",
       'My work appears in <em>Applied Soft Computing</em>, <em>Expert Systems with Applications</em>, <em>Machine Vision and Applications</em>, and the <em>International Journal of Artificial Intelligence in Education</em>, as well as IJCNN, BRACIS, SIBGRAPI, ICTAI, and AIED. I received the <strong>Best Paper Award</strong> in the AI in Education track of SBIE 2023. The AI line is funded by the <strong>Brazilian Ministry of Education</strong> and by <strong>FINEP</strong>. The <strong>Itaú Foundation</strong> selected it among 26 initiatives in its national Artificial Intelligence for Education call, and there is co-authorship at the Harvard Graduate School of Education and the University of Pennsylvania.',
     ],
@@ -69,10 +69,10 @@ const SITE = {
     en: [
       "My starting point was theoretical: partitional algorithms that embed partial supervision in the objective function itself. During optimization they learn the weight of each variable within each cluster. The idea is to let the model discover what matters, instead of fixing it in advance, and it connects everything I did afterwards.",
       "In <strong>computer vision</strong>, it became segmentation and detection in settings that break standard methods: partially submerged bathers in beach imagery, metaphase chromosomes for biological dosimetry, food on plates, real-time hand gestures.",
-      "The oldest strand is <strong>handwriting recognition</strong>. It began in 2007, with bank-cheque binarisation and zoning of handwritten documents. Today it holds up the education projects: recognising mathematical expressions written by public-school children, detecting the equation in a phone photo with no control of lighting or framing, transcribing essays from ruled paper. A child's handwriting looks nothing like the adult script in the field's benchmark corpora. That is what makes the problem hard, and it is where most of my recent work sits.",
+      "The oldest strand is <strong>handwriting recognition</strong>. It began in 2007, with bank-cheque binarization and zoning of handwritten documents. Today it holds up the education projects: recognizing mathematical expressions written by public-school children, detecting the equation in a phone photo with no control of lighting or framing, transcribing essays from ruled paper. A child's handwriting looks nothing like the adult script in the field's benchmark corpora. That is what makes the problem hard, and it is where most of my recent work sits.",
       "In <strong>AI for education</strong>, I work on what the field calls <strong>AIED Unplugged</strong>: tutoring systems that run without internet and without one device per student. Educational technology almost always assumes connectivity and a device per child, a condition Brazilian public schools rarely meet. Here the teacher is the bridge. They photograph the work solved on paper, the model runs on the phone itself, and the correction comes back.",
       "In <strong>natural language</strong>, I work with Portuguese models applied to school essay assessment. In <strong>accessibility</strong>, with augmentative and alternative communication: pictograms and compact models for people who do not communicate through speech. Until now Portuguese had no public corpus for it.",
-      "The same problem appears in a recent international report. The <a href='https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report' target='_blank' rel='noopener'>preliminary report</a> of the United Nations Independent International Scientific Panel on AI, published in July 2026, organises the effects of artificial intelligence into seven domains. One of them is <strong>societal applications</strong>: science, health, education and agriculture. What the report describes there is uneven benefit, uneven quality of delivery and weak evidence on impact. That is where my projects sit. Evidence is the part that shows up least, and that is why real-classroom studies and open datasets count here as much as the models do.",
+      "The same problem appears in a recent international report. The <a href='https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report' target='_blank' rel='noopener'>preliminary report</a> of the United Nations Independent International Scientific Panel on AI, published in July 2026, organizes the effects of artificial intelligence into seven domains. One of them is <strong>societal applications</strong>: science, health, education and agriculture. What the report describes there is uneven benefit, uneven quality of delivery and weak evidence on impact. That is where my projects sit. Evidence is the part that shows up least, and that is why real-classroom studies and open datasets count here as much as the models do.",
     ],
   },
 
@@ -94,8 +94,8 @@ const SITE = {
       title: { pt: "MathAIde — Tutor Inteligente Desplugado", en: "MathAIde — Unplugged Intelligent Tutor" },
       role: { pt: "Coordenador principal", en: "Principal investigator" },
       desc: {
-        pt: "Sistema tutor inteligente de matemática para o ensino fundamental, feito para rodar <strong>sem internet e em celulares de baixo custo</strong>. O professor fotografa a atividade resolvida à mão. O sistema detecta e reconhece as equações manuscritas, classifica o tipo de erro com base em teoria pedagógica e devolve recomendações. É uma resposta à exclusão digital nas escolas públicas brasileiras.",
-        en: "An intelligent tutoring system for elementary mathematics, built to run <strong>without internet on low-cost phones</strong>. The teacher photographs the work solved by hand. The system detects and recognises the handwritten equations, classifies the error type on pedagogical grounds and returns recommendations. It is an answer to the digital divide in Brazilian public schools.",
+        pt: "Sistema tutor inteligente de matemática para o ensino fundamental, feito para rodar <strong>sem internet e em celulares de baixo custo</strong>. O professor fotografa a atividade resolvida à mão. O sistema detecta e reconhece as equações manuscritas, classifica o tipo de erro com base em teoria pedagógica e devolve recomendações.",
+        en: "An intelligent tutoring system for elementary mathematics, built to run <strong>without internet on low-cost phones</strong>. The teacher photographs the work solved by hand. The system detects and recognizes the handwritten equations, classifies the error type on pedagogical grounds and returns recommendations.",
       },
       contributions: {
         pt: [
@@ -114,7 +114,7 @@ const SITE = {
       tags: ["Reconhecimento de manuscrito", "Deep Learning", "LLM", "Edge AI", "AIED"],
       outputs: {
         pt: "Publicado em IJAIED, IJHCI, <em>Education and Information Technologies</em>, AIED, SIBGRAPI e SBIE. O artigo <em>Teacher-Centered Intelligent Tutoring Systems</em> recebeu o <strong>Prêmio de Melhor Artigo</strong> da trilha de IA na Educação do SBIE 2023. Financiamento do <strong>FNDE/Ministério da Educação</strong> (2023–2024), no projeto em que foi desenvolvido o módulo de correção de matemática manuscrita da plataforma do programa Brasil na Escola, e da <strong>Fundação Itaú Social</strong> (2025–2026), que selecionou o projeto de geração de questões com LLMs leves entre 26 iniciativas do edital nacional de IA para Educação.",
-        en: "Published in IJAIED, IJHCI, <em>Education and Information Technologies</em>, AIED, SIBGRAPI, and SBIE. The paper <em>Teacher-Centered Intelligent Tutoring Systems</em> received the <strong>Best Paper Award</strong> in the AI in Education track of SBIE 2023. Funded by the <strong>FNDE / Brazilian Ministry of Education</strong> (2023–2024), in the project that built the handwritten maths correction module for the Brasil na Escola programme's platform, and by the <strong>Itaú Social Foundation</strong> (2025–2026), which selected the lightweight-LLM question generation project among 26 initiatives in its national AI for Education call.",
+        en: "Published in IJAIED, IJHCI, <em>Education and Information Technologies</em>, AIED, SIBGRAPI, and SBIE. The paper <em>Teacher-Centered Intelligent Tutoring Systems</em> received the <strong>Best Paper Award</strong> in the AI in Education track of SBIE 2023. Funded by the <strong>FNDE / Brazilian Ministry of Education</strong> (2023–2024), in the project that built the handwritten maths correction module for the Brasil na Escola program's platform, and by the <strong>Itaú Social Foundation</strong> (2025–2026), which selected the lightweight-LLM question generation project among 26 initiatives in its national AI for Education call.",
       },
       collab: {
         pt: "O sistema foi desenhado <em>com</em> professores: 14 professoras participaram das sessões de concepção, e a avaliação em sala real acompanhou 3 professores e 49 alunos ao longo de 12 aulas. O trabalho integra o consórcio brasileiro de IA Desplugada (UFRPE, UFAL/NEES, USP, UFPA e UEM), com coautoria na Harvard Graduate School of Education e na University of Pennsylvania.",
@@ -136,8 +136,8 @@ const SITE = {
       title: { pt: "Monitoramento Automático de Banhistas", en: "Automatic Bather Monitoring" },
       role: { pt: "Coordenador · Financiamento FACEPE", en: "Coordinator · Funded by FACEPE" },
       desc: {
-        pt: "Protótipo de sistema de visão computacional para detectar e rastrear banhistas nas praias da região metropolitana do Recife, uma das áreas com maior incidência de acidentes com tubarões do mundo. O desafio técnico é grande: pessoas parcialmente submersas, escala reduzida, ondas, reflexo e variação extrema de iluminação.",
-        en: "A computer vision prototype to detect and track bathers on the beaches of metropolitan Recife, one of the world's highest-incidence shark accident areas. The technical challenge is large: partially submerged people, small scale, waves, glare, and extreme lighting variation.",
+        pt: "Protótipo de sistema de visão computacional para detectar e rastrear banhistas nas praias da região metropolitana do Recife, uma das áreas com maior incidência de acidentes com tubarões do mundo. As pessoas aparecem parcialmente submersas e em escala reduzida, sob ondas, reflexo e variação extrema de iluminação.",
+        en: "A computer vision prototype to detect and track bathers on the beaches of metropolitan Recife, one of the world's highest-incidence shark accident areas. The people appear partially submerged and at small scale, under waves, glare, and extreme lighting variation.",
       },
       contributions: {
         pt: [
@@ -156,7 +156,7 @@ const SITE = {
       tags: ["Visão Computacional", "Deep Learning", "Segmentação", "Tracking"],
       outputs: {
         pt: "Publicado em IEEE ICTAI 2017 (90,31% de acurácia na detecção), BRACIS 2018 e ENIAC 2021 (F-score de 90,89% com LinkNet). Coordenei o projeto com financiamento da <strong>FACEPE</strong>, no edital de prevenção e mitigação de incidentes com tubarões conduzido com a Secretaria de Defesa Social via CEMIT. A proposta foi a única aprovada entre as seis submetidas. Gerou 4 TCCs, 3 iniciações científicas e 2 dissertações de mestrado.",
-        en: "Published at IEEE ICTAI 2017 (90.31% detection accuracy), BRACIS 2018, and ENIAC 2021 (90.89% F-score with LinkNet). I coordinated the project under <strong>FACEPE</strong> funding, in the state call on shark incident prevention run with the Secretariat of Social Defence through CEMIT. It was the only proposal approved of the six submitted. It produced 4 undergraduate theses, 3 research fellowships, and 2 master's dissertations.",
+        en: "Published at IEEE ICTAI 2017 (90.31% detection accuracy), BRACIS 2018, and ENIAC 2021 (90.89% F-score with LinkNet). I coordinated the project under <strong>FACEPE</strong> funding, in the state call on shark incident prevention run with the Secretariat of Social Defense through CEMIT. It was the only proposal approved of the six submitted. It produced 4 undergraduate theses, 3 research fellowships, and 2 master's dissertations.",
       },
     },
     {
@@ -234,7 +234,7 @@ const SITE = {
       dataset: {
         url: "https://www.kaggle.com/datasets/aibox-lab/portuguese-narrative-essays",
         pt: "<strong>Brazilian Portuguese Narrative Essays</strong>: 1.235 redações manuscritas de alunos de escola pública, transcritas, anonimizadas e avaliadas por três especialistas segundo uma rubrica de quatro competências. É o primeiro conjunto de redações do ensino fundamental em português para avaliação automática. Publicada pelo AIBox Lab no Kaggle sob CC BY-NC-SA, foi a base da competição do PROPOR 2024 e está documentada em <em>Data in Brief</em> (<a href='https://doi.org/10.1016/j.dib.2025.111526' target='_blank' rel='noopener'>2025</a>).",
-        en: "<strong>Brazilian Portuguese Narrative Essays</strong>: 1,235 handwritten essays by public-school students, transcribed, anonymised, and graded by three specialists against a four-competency rubric. It is the first elementary-school essay corpus in Portuguese for automated assessment. Published by AIBox Lab on Kaggle under CC BY-NC-SA, it was the basis for the PROPOR 2024 shared task and is documented in <em>Data in Brief</em> (<a href='https://doi.org/10.1016/j.dib.2025.111526' target='_blank' rel='noopener'>2025</a>).",
+        en: "<strong>Brazilian Portuguese Narrative Essays</strong>: 1,235 handwritten essays by public-school students, transcribed, anonymized, and graded by three specialists against a four-competency rubric. It is the first elementary-school essay corpus in Portuguese for automated assessment. Published by AIBox Lab on Kaggle under CC BY-NC-SA, it was the basis for the PROPOR 2024 shared task and is documented in <em>Data in Brief</em> (<a href='https://doi.org/10.1016/j.dib.2025.111526' target='_blank' rel='noopener'>2025</a>).",
       },
       from: 2021,
       to: null,
@@ -245,7 +245,7 @@ const SITE = {
       role: { pt: "Pesquisador · coordenação de Rafael Ferreira Mello", en: "Researcher · coordinated by Rafael Ferreira Mello" },
       desc: {
         pt: "São dois problemas encadeados, um de cada área. Primeiro é preciso <strong>ler</strong>. A redação chega manuscrita, com letra irregular, papel pautado e foto tirada de celular, e reconhecer esse texto é <strong>visão computacional</strong>. Só depois vem <strong>avaliar</strong>: restauração e verificação de pontuação com transformers explicáveis, pontuação automática com classificadores por votação e medida de coerência temática. A qualidade da segunda etapa depende inteiramente da primeira.",
-        en: "These are two chained problems, one from each field. First the text has to be <strong>read</strong>. The essay arrives handwritten, with irregular handwriting, ruled paper and a photo taken on a phone, and recognising it is <strong>computer vision</strong>. Only then comes <strong>assessment</strong>: explainable transformer-based punctuation restoration and verification, automated scoring with voting classifiers, and thematic coherence measurement. The quality of the second stage depends entirely on the first.",
+        en: "These are two chained problems, one from each field. First the text has to be <strong>read</strong>. The essay arrives handwritten, with irregular handwriting, ruled paper and a photo taken on a phone, and recognizing it is <strong>computer vision</strong>. Only then comes <strong>assessment</strong>: explainable transformer-based punctuation restoration and verification, automated scoring with voting classifiers, and thematic coherence measurement. The quality of the second stage depends entirely on the first.",
       },
       tags: ["Reconhecimento de manuscrito", "Visão Computacional", "NLP", "Transformers", "XAI"],
       contributions: {
@@ -256,15 +256,15 @@ const SITE = {
           "Pontuação automática por classificadores de votação e medida de coerência temática",
         ],
         en: [
-          "Handwritten text recognition for digitising school essays in Portuguese",
+          "Handwritten text recognition for digitizing school essays in Portuguese",
           "Visual document understanding with LoRA fine-tuning, comparing models under memory constraints",
           "Explainable transformer-based punctuation restoration and verification",
           "Automated scoring with voting classifiers and thematic coherence measurement",
         ],
       },
       outputs: {
-        pt: "A linha nasceu de um termo de execução descentralizada do <strong>FNDE/Ministério da Educação</strong>, a <em>Plataforma Adaptativa de Avaliação e Diagnóstico Pedagógico de Textos</em>, coordenada por <strong>Rafael Ferreira Mello</strong> e executada pelo NEES/UFAL com a UFRPE entre 2021 e 2023, no âmbito do programa Brasil na Escola. Participo como pesquisador. A ferramenta ficou aberta a qualquer escola pública pela Plataforma Integrada Brasil na Escola. Publicações em <em>Expert Systems with Applications</em> (2024), PROPOR 2024, ENIAC 2023 e SBIE 2023.",
-        en: "The line began with a decentralised execution agreement from the <strong>FNDE / Brazilian Ministry of Education</strong>, the <em>Adaptive Platform for Assessment and Pedagogical Diagnosis of Texts</em>, coordinated by <strong>Rafael Ferreira Mello</strong> and run by NEES/UFAL with UFRPE between 2021 and 2023, under the Brasil na Escola programme. I take part as a researcher. The tool was open to any public school through the Plataforma Integrada Brasil na Escola. Published in <em>Expert Systems with Applications</em> (2024), PROPOR 2024, ENIAC 2023, and SBIE 2023.",
+        pt: "A linha nasceu de um termo de execução descentralizada do <strong>FNDE/Ministério da Educação</strong>, a <em>Plataforma Adaptativa de Avaliação e Diagnóstico Pedagógico de Textos</em>, coordenada por <strong>Rafael Ferreira Mello</strong> e executada pelo NEES/UFAL com a UFRPE entre 2021 e 2023, no âmbito do programa Brasil na Escola. A ferramenta ficou aberta a qualquer escola pública pela Plataforma Integrada Brasil na Escola. Publicações em <em>Expert Systems with Applications</em> (2024), PROPOR 2024, ENIAC 2023 e SBIE 2023.",
+        en: "The line began with a decentralized execution agreement from the <strong>FNDE / Brazilian Ministry of Education</strong>, the <em>Adaptive Platform for Assessment and Pedagogical Diagnosis of Texts</em>, coordinated by <strong>Rafael Ferreira Mello</strong> and run by NEES/UFAL with UFRPE between 2021 and 2023, under the Brasil na Escola program. The tool was open to any public school through the Plataforma Integrada Brasil na Escola. Published in <em>Expert Systems with Applications</em> (2024), PROPOR 2024, ENIAC 2023, and SBIE 2023.",
       },
     },
     {
@@ -306,8 +306,8 @@ const SITE = {
         ],
       },
       outputs: {
-        pt: "Projeto de subvenção econômica da <strong>FINEP</strong>, coordenado por <strong>André Câmara</strong>, em parceria entre a UFRPE e a <a href=\"https://livox.com.br\" target=\"_blank\" rel=\"noopener\">Livox</a>. Participo como pesquisador.",
-        en: "An economic subvention project funded by <strong>FINEP</strong>, coordinated by <strong>André Câmara</strong>, in partnership between UFRPE and <a href=\"https://livox.com.br\" target=\"_blank\" rel=\"noopener\">Livox</a>. I take part as a researcher.",
+        pt: "Projeto de subvenção econômica da <strong>FINEP</strong>, coordenado por <strong>André Câmara</strong>, em parceria entre a UFRPE e a <a href=\"https://livox.com.br\" target=\"_blank\" rel=\"noopener\">Livox</a>.",
+        en: "An economic subvention project funded by <strong>FINEP</strong>, coordinated by <strong>André Câmara</strong>, in partnership between UFRPE and <a href=\"https://livox.com.br\" target=\"_blank\" rel=\"noopener\">Livox</a>.",
       },
       tags: ["Acessibilidade", "LLM", "Grafo de Conhecimento", "Pictogramas"],
     },
@@ -426,8 +426,8 @@ const SITE = {
   /* ---------- Orientações ---------- */
   supervision: {
     intro: {
-      pt: "Oriento no Mestrado Acadêmico em Informática Aplicada (PPGIA/UFRPE) e na graduação em Ciência da Computação. Já orientei mais de vinte trabalhos concluídos, e vários deles resultaram em publicações em conferências e periódicos internacionais.",
-      en: "I supervise in the Academic Master's in Applied Informatics (PPGIA/UFRPE) and in the undergraduate Computer Science program. I have supervised more than twenty completed projects, several of which led to publications at international conferences and journals.",
+      pt: "Oriento no Mestrado Acadêmico em Informática Aplicada (PPGIA/UFRPE) e na graduação em Ciência da Computação. Vários dos trabalhos concluídos resultaram em publicações em conferências e periódicos internacionais.",
+      en: "I supervise in the Academic Master's in Applied Informatics (PPGIA/UFRPE) and in the undergraduate Computer Science program. Several of the completed projects led to publications at international conferences and journals.",
     },
     current: [
       /* Orientação em andamento pode ficar sem `topic`: enquanto o tema não
@@ -437,12 +437,13 @@ const SITE = {
         topic: { pt: "Taxonomia de erros em matemática manuscrita no ensino fundamental", en: "A taxonomy of errors in elementary-school handwritten mathematics" } },
       { name: "Lucas Nascimento Tavora", since: "2026.1", level: { pt: "Mestrado", en: "Master's" },
         topic: { pt: "Reconhecimento de redações manuscritas escolares em nível de texto", en: "Text-level recognition of handwritten school essays" } },
-      { name: "Nicholas Camargo Silva", since: "2026", level: { pt: "Graduação", en: "Undergraduate" },
-        topic: { pt: "RealMath: reconhecimento de escrita matemática manuscrita infantil em atividades escolares reais", en: "RealMath: recognising children's handwritten mathematics in real school activities" } },
       { name: "Lucas Matheus do N. Alves", since: "2025", level: { pt: "Graduação", en: "Undergraduate" },
-        topic: { pt: "Processos de binarização de folhas manuscritas para o reconhecimento de redação", en: "Binarisation of handwritten sheets for essay recognition" } },
+        topic: { pt: "Processos de binarização de folhas manuscritas para o reconhecimento de redação", en: "Binarization of handwritten sheets for essay recognition" } },
     ],
     alumni: [
+      { name: "Nicholas Camargo Silva", year: "2026", level: { pt: "Graduação", en: "Undergraduate" },
+        topic: { pt: "RealMath: reconhecimento de escrita matemática manuscrita infantil em atividades escolares reais", en: "RealMath: recognizing children's handwritten mathematics in real school activities" },
+        note: { pt: "Publicado no SIBGRAPI 2026.", en: "Published at SIBGRAPI 2026." } },
       { name: "Cicero Pereira de Lima Júnior", year: "2026", level: { pt: "Mestrado", en: "Master's" },
         topic: { pt: "Otimização multiobjetivo de algoritmos de reconhecimento de equações matemáticas do ensino fundamental", en: "Multi-objective optimization of elementary-school mathematical equation recognition" } },
       { name: "Matheus Florentino S. C. G. dos Santos", year: "2026", level: { pt: "Graduação", en: "Undergraduate" },
@@ -455,7 +456,7 @@ const SITE = {
         topic: { pt: "Do manuscrito ao digital: reconhecimento óptico de caracteres e pós-processamento ortográfico em escrita estudantil brasileira", en: "From handwriting to digital: optical character recognition and spelling post-processing in Brazilian student writing" } },
       { name: "Lucas Valentim Dias", year: "2025", level: { pt: "Graduação", en: "Undergraduate" },
         topic: { pt: "Aplicação de reconhecimento de texto manuscrito (HTR) para a digitalização de redações do ensino médio em português",
-                 en: "Applying handwritten text recognition (HTR) to digitise high-school essays in Portuguese" } },
+                 en: "Applying handwritten text recognition (HTR) to digitize high-school essays in Portuguese" } },
       { name: "Everton da Silva Souza", year: "2025", level: { pt: "Iniciação científica", en: "Research fellowship" },
         topic: { pt: "Detecção de equações manuscritas em dispositivos móveis desconectados e de baixo custo",
                  en: "Handwritten equation detection in disconnected, low-cost mobile devices" },
@@ -479,12 +480,14 @@ const SITE = {
   /* ---------- Serviço acadêmico ---------- */
   service: {
     pt: [
-      "Um dos líderes do <a href='https://dc.ufrpe.br/node/14' target='_blank' rel='noopener'><strong>VCL — Visual Computing Lab</strong></a>, laboratório de pesquisa em computação visual do Departamento de Computação da UFRPE, e membro do <a href='https://aiboxlab.org' target='_blank' rel='noopener'><strong>AIBox Lab</strong></a>, laboratório de inteligência artificial do mesmo departamento, e membro pesquisador do <a href='https://www.nees.ufal.br' target='_blank' rel='noopener'><strong>NEES</strong></a>, na UFAL.",
+      "Um dos líderes do <a href='https://dc.ufrpe.br/node/14' target='_blank' rel='noopener'><strong>VCL — Visual Computing Lab</strong></a>, de computação visual, e membro do <a href='https://aiboxlab.org' target='_blank' rel='noopener'><strong>AIBox Lab</strong></a>, de inteligência artificial, ambos no Departamento de Computação da UFRPE.",
+      "Membro pesquisador do <a href='https://www.nees.ufal.br' target='_blank' rel='noopener'><strong>NEES</strong></a>, na UFAL.",
       "Participação em mais de 30 bancas de mestrado, doutorado, qualificação e trabalhos de conclusão na UFRPE, UFPE e UPE.",
       "Revisor e autor em BRACIS, SIBGRAPI, ENIAC, SBIE, AIED, IJCNN e ICTAI.",
     ],
     en: [
-      "One of the leaders of <a href='https://dc.ufrpe.br/node/14' target='_blank' rel='noopener'><strong>VCL — Visual Computing Lab</strong></a>, the visual computing research lab of UFRPE's Department of Computing, and a member of <a href='https://aiboxlab.org' target='_blank' rel='noopener'><strong>AIBox Lab</strong></a>, the artificial intelligence laboratory of the same department, and a research member of <a href='https://www.nees.ufal.br' target='_blank' rel='noopener'><strong>NEES</strong></a>, at UFAL.",
+      "One of the leaders of <a href='https://dc.ufrpe.br/node/14' target='_blank' rel='noopener'><strong>VCL — Visual Computing Lab</strong></a>, for visual computing, and a member of <a href='https://aiboxlab.org' target='_blank' rel='noopener'><strong>AIBox Lab</strong></a>, for artificial intelligence, both in UFRPE's Department of Computing.",
+      "A research member of <a href='https://www.nees.ufal.br' target='_blank' rel='noopener'><strong>NEES</strong></a>, at UFAL.",
       "Served on more than 30 master's, doctoral, qualifying, and undergraduate thesis committees at UFRPE, UFPE, and UPE.",
       "Reviewer and author at BRACIS, SIBGRAPI, ENIAC, SBIE, AIED, IJCNN, and ICTAI.",
     ],

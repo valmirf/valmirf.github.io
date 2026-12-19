@@ -20,10 +20,11 @@
   let lang = localStorage.getItem(STORE_LANG)
     || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
 
-  /* {n} num rótulo vira a contagem real de publicações — assim o número
-     nunca desencontra da lista. */
+  /* {n} e {p} num rótulo viram a contagem real de publicações e de projetos —
+     assim o número nunca desencontra da lista. */
   const t = (k) => ((UI[lang] && UI[lang][k]) || k)
-    .replace("{n}", () => SITE.publications.length);
+    .replace("{n}", () => SITE.publications.length)
+    .replace("{p}", () => SITE.projects.length);
   const L = (f) => (f && typeof f === "object" && !Array.isArray(f) ? (f[lang] ?? f.pt) : f);
   const url = (p) => ROOT + p;
 
