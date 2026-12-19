@@ -642,7 +642,7 @@
     </section>`;
 
   function pubRow(p) {
-    const award = p.award ? ` <span class="pub__award">(${t("pubs.award")})</span>` : "";
+    const award = p.award ? ` <span class="pub__award">(${p.award === true ? t("pubs.award") : L(p.award)})</span>` : "";
     const scholar = "https://scholar.google.com/scholar?q=" + encodeURIComponent(p.t);
     const out = [];
     if (p.doi)  out.push(`<a href="https://doi.org/${p.doi}" target="_blank" rel="noopener">doi</a>`);
