@@ -22,7 +22,7 @@ const SITE = {
     links: {
       linkedin: "https://www.linkedin.com/in/valmir-macario-filho-83b4027/",
       github: "https://github.com/valmirf",
-      scholar: "https://scholar.google.com.br/citations?user=-UpehpcAAAAJ",
+      scholar: "https://scholar.google.com.br/citations?user=jwM31K0AAAAJ",
       orcid: "https://orcid.org/0000-0002-7816-5759",
       researchgate: "https://www.researchgate.net/profile/Valmir-Macario",
       vcl: "https://dc.ufrpe.br/node/14",
@@ -35,8 +35,8 @@ const SITE = {
   /* ---------- Nota discreta abaixo dos links ---------- */
   metrics: {
     line: {
-      pt: 'Mais de 560 citações e índice h 12, segundo o <a href="https://scholar.google.com.br/citations?user=-UpehpcAAAAJ" target="_blank" rel="noopener">Google Acadêmico</a>.',
-      en: 'Over 560 citations and an h-index of 12, per <a href="https://scholar.google.com.br/citations?user=-UpehpcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.',
+      pt: '629 citações, índice h 12 e índice i10 17, segundo o <a href="https://scholar.google.com.br/citations?user=jwM31K0AAAAJ" target="_blank" rel="noopener">Google Acadêmico</a>.',
+      en: '629 citations, an h-index of 12, and an i10-index of 17, per <a href="https://scholar.google.com.br/citations?user=jwM31K0AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.',
     },
   },
 
@@ -503,8 +503,9 @@ const SITE = {
   publications: [
     { y: 2026, t: "A Mixed User-Centered Approach to Enable Augmented Intelligence in Intelligent Tutoring Systems: The Case of MathAIde App", doi: "10.1080/10447318.2025.2553778", a: "G. Guerino, L. Rodrigues, L. Bianchini, M. Alves, M. Marinho, T. Veloso, V. Macario, D. Dermeval, T. Vieira, I. I. Bittencourt, S. Isotani", v: "International Journal of Human–Computer Interaction, 42(8), 6558–6580", k: "journal", c: 2, topic: "aied", proj: "mathaide" },
     { y: 2026, t: "Redesigning the Validation of AI-Generated Content in an AIED-Unplugged System: A Participatory Design Study with Teachers", doi: "10.1007/978-3-032-29788-4_24", a: "E. Neto, M. Alves, V. Aguiar, A. Barros, M. Santos, J. Gomes, G. Silva, M. Siqueira, I. I. Bittencourt, S. Isotani, V. Macario, D. Dermeval, L. Rodrigues", v: "International Conference on Artificial Intelligence in Education (AIED)", k: "conference", topic: "aied", proj: "mathaide" },
-    { y: 2026, t: "RealMath: Reconhecimento de Escrita Matemática Manuscrita Infantil em Atividades Escolares Reais", a: "N. C. Silva, E. Souza, F. R. Cordeiro, R. Carvalho, S. Chevtchenko, L. Rodrigues, V. Macario", v: "Workshop of Undergraduate Works (WUW), SIBGRAPI", k: "conference", topic: "ocr", proj: "mathaide" },
-    { y: 2026, t: "Aritma: Aplicativo Offline para Apoio à Geração de Lista de Questões Matemáticas alinhadas à BNCC com SLMs", a: "L. Rodrigues, A. Barros, M. Monteiro, M. Alves, E. Neto, V. Aguiar, J. G. Silva, D. Dermeval, I. I. Bittencourt, S. Isotani, V. Macario", v: "Apps.Edu — Feira de Aplicativos Educacionais", k: "conference", topic: "aied", proj: "mathaide" },
+    { y: 2026, t: "AIED Unplugged, Teacher Workload, and Numeracy Learning: A Clustered Quasi-Experimental Mixed-Methods Study", doi: "10.1186/s40561-026-00465-x", s: { pt: "Primeiro estudo quantitativo do projeto: ensaio quase-experimental com grupos, medindo carga de trabalho do professor e aprendizagem de numeracia.", en: "The project's first quantitative study: a clustered quasi-experimental trial measuring teacher workload and numeracy learning." }, a: "L. Rodrigues, G. Guerino, T. E. Silva, L. Bianchini, M. Alves, G. C. Challco, T. Vieira, M. Marinho, V. Macario, D. Dermeval, I. I. Bittencourt, S. Isotani", v: "Smart Learning Environments, 13(1), 48", k: "journal", c: 1, hl: true, topic: "aied", proj: "mathaide" },
+    { y: 2026, t: "RealMath: Recognition of Children's Handwritten Mathematical Expressions in Real-World School Activities", a: "N. C. Silva, E. Souza, F. R. Cordeiro, R. Carvalho, S. Chevtchenko, L. Rodrigues, V. Macario", v: "SIBGRAPI Conference on Graphics, Patterns and Images, 591–599", k: "conference", topic: "ocr", proj: "mathaide" },
+    { y: 2026, t: "Aritma: Aplicativo Offline para Apoio à Geração de Lista de Questões Matemáticas alinhadas à BNCC com SLMs", a: "L. Rodrigues, A. Barros, M. Monteiro, M. Alves, E. Neto, V. Aguiar, J. G. Silva, D. Dermeval, I. I. Bittencourt, S. Isotani, V. Macario", v: "Congresso Brasileiro de Informática na Educação (CBIE), 148–151", k: "conference", topic: "aied", proj: "mathaide" },
     { y: 2025, t: "Forecasting AWS Spot Prices: Comparative Analysis of Deep Learning Architectures and Residual Auto-Correlation", doi: "10.1007/s11761-025-00475-6", a: "S. Berdine, V. Macario, R. W. A. de Medeiros", v: "Service Oriented Computing and Applications", k: "journal", topic: "ml" },
     { y: 2025, t: "“Small Device, Big Decision”: Comparing Lightweight LLMs' Computational Performance and Output Quality for AIED Unplugged", doi: "10.1007/978-3-031-99267-4_20", a: "M. Monteiro, A. Barros, L. Rodrigues, D. Dermeval, I. I. Bittencourt, S. Isotani, V. Macario", v: "International Conference on Artificial Intelligence in Education (AIED)", k: "conference", c: 4, topic: "aied", proj: "mathaide" },
     { y: 2025, t: "Geração de Questões com LLMs Leves: Um Estudo Inicial sobre a Percepção de Educadores", doi: "10.5753/sbie.2025.12574", a: "M. M. Santos, A. P. Barros, E. Santos, J. G. da Silva, S. Isotani, I. I. Bittencourt, V. Macario", v: "Simpósio Brasileiro de Informática na Educação (SBIE)", k: "conference", c: 4, topic: "aied", proj: "mathaide" },
