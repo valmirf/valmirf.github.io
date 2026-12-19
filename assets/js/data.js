@@ -439,6 +439,9 @@ const SITE = {
         topic: { pt: "Reconhecimento de redações manuscritas escolares em nível de texto", en: "Text-level recognition of handwritten school essays" } },
       { name: "Lucas Matheus do N. Alves", since: "2025", level: { pt: "Graduação", en: "Undergraduate" },
         topic: { pt: "Processos de binarização de folhas manuscritas para o reconhecimento de redação", en: "Binarization of handwritten sheets for essay recognition" } },
+      { name: "Everton da Silva Souza", since: "2025", level: { pt: "Graduação", en: "Undergraduate" },
+        topic: { pt: "Detecção de equações manuscritas em dispositivos móveis desconectados e de baixo custo",
+                 en: "Handwritten equation detection in disconnected, low-cost mobile devices" } },
     ],
     alumni: [
       { name: "Nicholas Camargo Silva", year: "2026", level: { pt: "Graduação", en: "Undergraduate" },
